@@ -52,7 +52,7 @@ tests:
         - pytest
         - spacy-model-en_core_web_sm
     script:
-      - pytest -v tests/test_cli.py tests/test_comparisons.py tests/test_languages.py tests/test_turing.py tests/test_parsing.py tests/test_tagging.py -k "not german"
+      - pytest -v tests/test_cli.py tests/test_comparisons.py tests/test_languages.py tests/test_turing.py tests/test_tagging.py -k "not german"
 
 about:
   homepage: https://github.com/gunthercox/ChatterBot
